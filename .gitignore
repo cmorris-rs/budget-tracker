@@ -1,0 +1,10 @@
+.obsidian/workspace.json
+.DS_Store
+*.swp
+.cache/
+.pytest_cache/
+.ruff_cache/
+.idea/
+.env.*.local
+.direnv/
+*.tmp
